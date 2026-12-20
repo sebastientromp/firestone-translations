@@ -1,0 +1,1517 @@
+{
+	"decktracker": {
+		"assembled-card": "合成：{{value}}",
+		"guessed-info": {
+			"attack": "攻撃力",
+			"health": "体力"
+		},
+		"gift-created-by-unknown": "別のカードによって作成されました",
+		"overlay": {
+			"lobby": {
+				"tab-cards": "カード",
+				"tab-mulligan": "マリガン"
+			},
+			"mulligan": {
+				"chip-format": "フォーマット",
+				"chip-opponent": "対戦相手",
+				"chip-period": "期間",
+				"chip-rank": "ランク",
+				"chip-turn": "ターン",
+				"loading": "マリガンデータをロード中…"
+			}
+		},
+		"unknown-card-drawn": "ターン{{value}}で引いた",
+		"unknown-card-kept": "マリガンで保持した",
+		"unknown-cards-count": "{{value}}枚の不明なカード",
+		"zones": {
+			"legendary-bucket": "カードセット：{{cardName}}"
+		}
+	},
+	"settings": {
+		"decktracker": {
+			"your-deck": {
+				"counters": {
+					"crash-of-thunder-label": "「雷鳴の轟き」",
+					"crash-of-thunder-tooltip": "手札かデッキに「雷鳴の轟き」があるとき、このターンに使用した自然呪文の数を表示します",
+					"cthun-cost-label": "「クトゥーン」のコスト",
+					"cthun-cost-tooltip": "「帝国の目クトゥーン」のコスト減少を表示します",
+					"hodir-label": "「ホディル」",
+					"hodir-tooltip": "「巨人の父ホディル」があと何体のミニオンを8/8にできるかを表示します",
+					"specific-deaths": "対戦相手の「{{cardName}}」が死亡した回数を表示します",
+					"therazane-label": "「セラゼイン」",
+					"therazane-tooltip": "次の呪文が2回発動する呪文系統を表示します",
+					"ysondre-label": "「イソンドレ」",
+					"ysondre-tooltip": "この試合中に死亡した「イソンドレ」の数を表示します"
+				}
+			},
+			"opponent-deck": {
+				"counters": {
+					"cards-discarded-tooltip": "この試合で対戦相手が破棄したカードの枚数を表示します",
+					"cthun-cost-label": "「クトゥーン」のコスト",
+					"cthun-cost-tooltip": "「帝国の目クトゥーン」のコスト減少を表示します",
+					"hero-attacks-tooltip": "この試合で対戦相手のヒーローが攻撃した回数を表示します",
+					"nzoth-dreams-end-label": "「夢の終焉ン=ゾス」",
+					"nzoth-dreams-end-tooltip": "有効にすると、対戦相手が断末魔ミニオンを1体以上召喚したあと、その召喚数と「夢の終焉ン=ゾス」の現在のコストを表示します"
+				},
+				"legendary-buckets-collapsed": "閉じた状態",
+				"legendary-buckets-expanded": "開いた状態",
+				"legendary-buckets-label": "闘技場のレジェンドカードセット",
+				"legendary-buckets-off": "オフ",
+				"legendary-buckets-tooltip": "闘技場と地下闘技場で、対戦相手のデッキに含まれると推定されるレジェンドカードセットを表示します。閉じた状態でも見出しは表示され、対戦中に開けます。"
+			}
+		},
+		"general": {
+			"data": {
+				"refresh-signed-out": "サーバーから対戦履歴をすべて再ダウンロードするには、サインインが必要です。",
+				"keep-local-games-label": "ローカルの対戦を残す",
+				"keep-local-games-tooltip": "更新時に、自動削除などでサーバーから消えた対戦もアプリに残します。オフにすると、サーバーから取得した対戦のみを保持し、端末の対戦履歴を削除します。"
+			},
+			"launch": {
+				"show-main-window-on-launch-label": "起動時にメインウィンドウを開く",
+				"show-main-window-on-launch-tooltip": "オフにすると、Firestoneはシステムトレイで起動します。トレイアイコンからメインウィンドウを開いてください。",
+				"startup-launch-action-label": "Firestoneの起動時",
+				"startup-launch-action-options": {
+					"battle-net": "Battle.netを開く",
+					"hearthstone": "ハースストーンを起動",
+					"off": "オフ"
+				},
+				"startup-launch-action-tooltip": "手動で起動したときにFirestoneが何を開くかを選択します。"
+			},
+			"mods": {
+				"download-failed": "Modライブラリをダウンロードできませんでした。「Modを有効にする」をもう一度クリックすると再開します。",
+				"wrong-path-error": "ゲームのインストール場所がハースストーンのフォルダではないようです。パスを確認して、「確認」をもう一度クリックしてください。"
+			},
+			"widgets": {
+				"card-tooltip-canvas-fallback": "カード画像の代替表示",
+				"card-tooltip-canvas-fallback-tooltip": "カードのツールチップ画像を読み込めないとき、壊れた画像の代わりにカードを描画します。"
+			},
+			"account": {
+				"hide-premium-lock-buttons-label": "プレミアムのロックボタンを隠す",
+				"hide-premium-lock-buttons-tooltip": "プレミアム機能の1日の無料回数を使い切ったあとに出るプレミアム案内ボタンを隠します",
+				"intro-other": "ほかのログイン方法をこのFirestoneアカウントにリンクします。",
+				"link-generic-label": "アカウント",
+				"link-need-sign-in": "先にFirestoneにサインインしてから、もう一度リンクしてください。",
+				"link-provider-button": "リンク",
+				"link-provider-tooltip": "{{provider}}を、このFirestoneアカウントへの別のサインイン方法として追加します。",
+				"link-provider-unavailable": "このログインはまだ利用できません。",
+				"provider-email": "メール",
+				"provider-google": "Google",
+				"provider-wechat": "WeChat",
+				"unlink-generic-failed": "このログインを解除できませんでした。あとでもう一度お試しください。",
+				"unlink-generic-label": "アカウント",
+				"unlink-provider-button": "解除",
+				"unlink-provider-confirmation": "よろしいですか？",
+				"unlink-provider-tooltip": "{{provider}}を、このFirestoneアカウントのサインイン方法から外します。",
+				"link-provider-failed": "リンクを開始できませんでした。後でもう一度お試しください。"
+			},
+			"privacy": {
+				"intro": "Firestoneと広告パートナーがこの端末のデータをどのように利用するかを管理します。",
+				"manage-button": "管理",
+				"manage-label": "広告のプライバシー設定",
+				"manage-tooltip": "広告のプライバシー設定を開きます。表示される項目は地域によって異なります。",
+				"title": "プライバシー"
+			},
+			"quests": {
+				"list-size-label": "クエスト一覧のサイズ"
+			},
+			"appearance": {
+				"overlay-theme": {
+					"app-selector-label": "アプリのテーマ",
+					"battlegrounds-selector-label": "バトルグラウンドオーバーレイ",
+					"brown": "ブラウン",
+					"color": {
+						"class-deathknight": "デスナイト",
+						"class-demonhunter": "デーモンハンター",
+						"class-druid": "ドルイド",
+						"class-hunter": "ハンター",
+						"class-mage": "メイジ",
+						"class-neutral": "中立",
+						"class-paladin": "パラディン",
+						"class-priest": "プリースト",
+						"class-rogue": "ローグ",
+						"class-shaman": "シャーマン",
+						"class-warlock": "ウォーロック",
+						"class-warrior": "ウォリアー",
+						"loss": "負け",
+						"rarity-common": "コモンレアリティ",
+						"rarity-epic": "エピックレアリティ",
+						"rarity-free": "フリーレアリティ",
+						"rarity-legendary": "レジェンダリーレアリティ",
+						"rarity-rare": "レアレアリティ",
+						"result-loss": "試合履歴の敗北",
+						"result-win": "試合履歴の勝利",
+						"scale-high": "統計スケール（最高）",
+						"scale-low": "統計スケール（最低）",
+						"stat-attack": "攻撃",
+						"stat-cost": "コスト",
+						"stat-health": "体力",
+						"tie": "引き分け",
+						"tier-a": "ティアA",
+						"tier-b": "ティアB",
+						"tier-c": "ティアC",
+						"tier-d": "ティアD",
+						"tier-e": "ティアE",
+						"tier-s": "ティアS",
+						"win": "勝利",
+						"window-background": "ウィンドウの背景"
+					},
+					"constructed-selector-label": "ハースストーン・闘技場・マーセナリーズのオーバーレイ",
+					"follow-app": "アプリのテーマと同じ",
+					"group": {
+						"results": "結果の色"
+					},
+					"magenta": "マゼンタ",
+					"plum": "プラム",
+					"results-hint": "勝利・引き分け・敗北の表示と、統計値の良し悪しの色分けに使われます。"
+				}
+			}
+		},
+		"battlegrounds": {
+			"overlay": {
+				"hero-power-tips-label": "ヒーローパワーのヒント",
+				"hero-power-tips-tooltip": "ヒーローパワーにマウスを重ねると、Firestoneコミュニティが書いたヒントを表示します（プレミアム）。",
+				"quest-stats-frame-size-label": "クエストウィジェットのサイズ",
+				"quest-stats-size-label": "クエスト統計のサイズ",
+				"tavern-stats-label": "ホバーで酒場統計を表示",
+				"tavern-stats-tooltip": "酒場のアップグレードボタンにカーソルを合わせると、そのヒーローのおすすめカーブと、次のティアに到達する目安を表示します。",
+				"leaderboard-as-list-label": "ランキング情報を別のリストに表示",
+				"leaderboard-as-list-tooltip": "各ヒーローのポートレートの下ではなく、画面上で自由に移動できるリストにプレイヤー名、MMR、酒場グレードを表示します。",
+				"leaderboard-list-size-label": "ランキングリストのサイズ"
+			},
+			"general": {
+				"trinket-stats-bracket-label": "装飾品の統計対象",
+				"trinket-stats-bracket-tooltip": "装飾品ショップの統計に使用するプレイヤー集団を選びます。対戦中に数値にマウスを合わせると、もう一方の集団の統計を表示します。"
+			},
+			"use-new-tribe-icons-label": "新しい種族アイコンを使用"
+		}
+	},
+	"website": {
+		"constructed": {
+			"assemble-game": "試合",
+			"assemble-games": "試合",
+			"assemble-games-hint": "ベースが提示された試合です。複数のベースを合成した試合は、ベースごとに1回ずつ数えられます。",
+			"discover-offered-count-hint": "このカードが提示された回数",
+			"assemble-class-label": "クラス"
+		},
+		"account": {
+			"account-id-copied": "アカウントIDをコピーしました",
+			"copy-account-id": "アカウントIDをコピー",
+			"sign-in": "サインイン",
+			"sign-out": "サインアウト",
+			"go-premium": "プレミアムにする",
+			"manage-subscription": "サブスクリプションを管理",
+			"logins-title": "サインイン方法",
+			"main-login": "メインログイン"
+		},
+		"auth": {
+			"web-subtitle": "Firestoneのウェブサイトにサインイン",
+			"callback": {
+				"link-returning-generic": "Firestoneアプリに戻ります。このログインでFirestoneアカウントにサインインできます。",
+				"link-success-email": "メールログインを追加しました",
+				"link-success-google": "Googleをリンクしました",
+				"link-success-wechat": "WeChatをリンクしました"
+			},
+			"continue-with-wechat": "WeChatで続ける",
+			"email": {
+				"back-to-sign-in": "サインインに戻る",
+				"confirm-password": "新しいパスワードを確認",
+				"create-account": "アカウントを作成",
+				"display-name": "表示名",
+				"email": "メール",
+				"errors": {
+					"already-linked": "このFirestoneアカウントにはすでにメールログインがあります。",
+					"email-in-use": "このメールはすでに使われています。サインインするか、パスワードをリセットしてください。",
+					"email-not-verified": "先にメールアドレスを確認してください。受信トレイのリンクを開いてください。",
+					"email-pending": "このメールの登録は確認待ちです。その受信トレイを見るか、明日もう一度お試しください。",
+					"invalid-credentials": "メールアドレスまたはパスワードが違います。",
+					"invalid-email": "有効なメールアドレスを入力してください。",
+					"invalid-fs-token": "Firestoneのセッションが切れました。アプリから再度ログインしてやり直してください。",
+					"invalid-password": "パスワードは10〜200文字にしてください。",
+					"invalid-token": "このリンクは無効か、期限切れです。新しいリンクをリクエストしてください。",
+					"password-mismatch": "2つのパスワードが一致しません。",
+					"too-many-requests": "試行回数が多すぎます。数分待ってからもう一度お試しください。"
+				},
+				"forgot-password": "パスワードをお忘れですか？",
+				"link-email": "メールログインを追加",
+				"new-password": "新しいパスワード",
+				"no-account": "アカウントを作成",
+				"or": "または",
+				"password": "パスワード",
+				"password-hint": "10文字以上。",
+				"resend-verification": "確認メールを再送",
+				"reset-done-body": "Firestoneアプリに戻っています…",
+				"reset-done-title": "パスワードを更新しました",
+				"reset-password": "新しいパスワードを設定",
+				"reset-sent": "{{email}} のアカウントがある場合、パスワード再設定のリンクを送りました。",
+				"reset-subtitle": "新しいパスワードを選んでください",
+				"send-reset": "再設定リンクを送る",
+				"sign-in": "メールでサインイン",
+				"verification-sent": "{{email}} に確認リンクを送りました。開いて完了してください。",
+				"verified-body": "Firestoneアプリに戻っています…",
+				"verified-title": "メールを確認しました",
+				"verifying": "メールを確認しています…"
+			},
+			"errors": {
+				"missing-link-token-generic": "このリンクは期限切れです。Firestoneアプリの設定からリンク用ボタンをもう一度開いてください。",
+				"provider-not-configured": "このログインはまだ利用できません。あとでもう一度お試しください。"
+			},
+			"link-subtitle-email": "Firestoneアカウントにメールとパスワードのログインを追加",
+			"link-subtitle-google": "GoogleをFirestoneアカウントにリンク",
+			"link-subtitle-wechat": "WeChatをFirestoneアカウントにリンク",
+			"linking-google": "Googleへ移動しています…",
+			"linking-wechat": "WeChatへ移動しています…",
+			"privacy-suffix": "。",
+			"pitch": {
+				"premium": "Premiumに登録してFirestoneを無制限で利用",
+				"replays": "リプレイをより長くオンラインに保持",
+				"sync": "統計を追跡し、設定をデバイスや再インストール間で同期",
+				"title": "Firestoneにサインイン"
+			}
+		},
+		"contribute": {
+			"admin": {
+				"action-contributor-added": "貢献者を追加",
+				"action-contributor-removed": "貢献者を削除",
+				"action-contributor-updated": "貢献者を更新",
+				"action-created": "作成",
+				"action-edited": "編集",
+				"action-restored": "復元",
+				"action-unpublished": "非公開",
+				"add": "+ 貢献者を追加",
+				"add-confirm": "追加",
+				"add-title": "貢献者を追加",
+				"added": "{{name}}が貢献できるようになりました。",
+				"admin-hint": "管理者はすべての内容を編集でき、貢献者を管理できます。",
+				"after": "変更後",
+				"all-content-types": "すべて",
+				"badge": "ヒントに表示するバッジ",
+				"before": "変更前",
+				"cancel": "キャンセル",
+				"col-account": "アカウント",
+				"col-action": "内容",
+				"col-actions": "操作",
+				"col-added": "追加日",
+				"col-content-types": "編集可",
+				"col-role": "役割",
+				"col-target": "対象",
+				"col-when": "日時",
+				"col-who": "実行者",
+				"confirm-remove": "{{name}}を削除しますか？公開済みのヒントは残りますが、編集はできなくなります。",
+				"confirm-restore": "この変更の前の内容にヒントを戻しますか？",
+				"confirm-restore-creation": "このヒントは以前は存在しませんでした。続行するとヒントが削除されます。続行しますか？",
+				"details": "変更の詳細",
+				"display-name": "ヒントに表示する名前",
+				"display-name-hint": "プレイヤーには、その人が書いたすべてのヒントの横にこの名前が表示されます。",
+				"edit": "編集",
+				"edit-title": "貢献者を編集",
+				"form-error-content-types": "編集できる項目を1つ以上選んでください。",
+				"form-error-exists": "このアカウントはすでに貢献者です（{{name}}）。既存の項目を編集してください。",
+				"form-error-link": "プロフィールリンクは https:// で始まる必要があります。",
+				"form-error-name": "ヒントに表示する名前を入力してください。",
+				"form-error-user-id": "アカウントIDを入力してください。",
+				"link": "プロフィールリンク",
+				"link-hint": "任意、ヒントに表示",
+				"loading": "貢献者とアクティビティを読み込み中…",
+				"nav-label": "管理者",
+				"no-activity": "まだ変更はありません。",
+				"no-badge": "なし",
+				"no-contributors": "まだ貢献者はいません。",
+				"nothing": "（なし）",
+				"remove": "削除",
+				"removed": "{{name}}を削除しました。",
+				"restore": "変更前の版に戻す",
+				"restore-creation": "このヒントを取り下げる",
+				"restored": "復元しました。アプリには数時間以内に反映されます。",
+				"role-admin": "管理者",
+				"role-author": "作者",
+				"save": "保存",
+				"soon": "近日",
+				"subtitle": "貢献者と履歴",
+				"tab-activity": "アクティビティ",
+				"tab-contributors": "貢献者 - {{value}}",
+				"title": "管理者",
+				"updated": "{{name}}を更新しました。",
+				"user-id": "アカウントID",
+				"user-id-hint": "プレイヤーは、ウェブサイトのアカウントメニューの「アカウントIDをコピー」で確認できます。",
+				"user-id-placeholder": "プレイヤーがアカウントメニューからコピーしたIDを貼り付け",
+				"view": "表示",
+				"you": "（あなた）"
+			},
+			"comps": {
+				"nav-label": "構成"
+			},
+			"errors": {
+				"audit_entry_not_found": "この変更はもう見つかりません。",
+				"contradictory_tribes": "同じ種族を「含む」と「含まない」の両方にはできません。",
+				"contributor_not_found": "この貢献者はすでに削除されています。",
+				"duplicate_variant": "このバリアントのヒントはすでにあります。そちらを編集してください。",
+				"generic": "公開できませんでした（{{code}}）。下書きはこの端末に残しています。",
+				"generic-admin": "処理できませんでした（{{code}}）。もう一度お試しください。",
+				"invalid_json": "リクエストの形式が正しくありません。",
+				"invalid_role": "不明な役割です。",
+				"invalid_token": "サインアウトされています。公開するには、もう一度サインインしてください。",
+				"invalid_url": "プロフィールリンクは https:// で始まる必要があります。",
+				"item_not_found": "このヒントはもう存在しません。",
+				"last_admin": "管理者は常に1人以上必要です。",
+				"network_error": "サーバーに接続できませんでした。接続を確認してもう一度お試しください。",
+				"not_a_contributor": "このアカウントはもうヒントを公開できません。",
+				"not_an_admin": "このアカウントはもう管理者ではありません。",
+				"not_configured": "現在、貢献機能は利用できません。",
+				"not_your_item": "このヒントは別の作者のものです。",
+				"required": "必須項目が空です。",
+				"signed_out": "サインアウトされています。公開するには、もう一度サインインしてください。",
+				"too_long": "このヒントは長すぎます。",
+				"unknown_content_type": "存在しないコンテンツタイプが含まれています。",
+				"unknown_hero": "このヒーローはバトルグラウンドのヒーローではありません。",
+				"unknown_hero_power": "このヒーローパワーはまだ登録されていません。",
+				"unknown_tribe": "バトルグラウンドの種族ではないものが含まれています。"
+			},
+			"hero-power-tips": {
+				"add-hero": "+ ヒーロー専用",
+				"add-lobby": "+ ロビー条件",
+				"basic-tip": "基本のヒント",
+				"confirm-delete": "このヒントを削除しますか？プレイヤーには表示されなくなります。",
+				"curve-3-on-3": "3オン3",
+				"curve-basic": "基本",
+				"curves": "カーブ",
+				"delete": "削除",
+				"deleted": "ヒントを削除しました。",
+				"details": "詳細",
+				"details-hint": "任意 - アプリのみ",
+				"details-placeholder": "いつ方針を変えるか、ショップで何を探すか",
+				"discard": "破棄",
+				"edit": "編集",
+				"filter-all": "すべて",
+				"filter-label": "フィルター",
+				"filter-none": "まだヒントなし",
+				"filter-update": "更新が必要",
+				"form-title-edit-basic": "基本のヒントを編集",
+				"form-title-edit-hero": "ヒーロー専用ヒントを編集",
+				"form-title-edit-lobby": "ロビー条件のヒントを編集",
+				"form-title-new-basic": "新しい基本のヒント",
+				"form-title-new-hero": "新しいヒーロー専用ヒント",
+				"form-title-new-lobby": "新しいロビー条件のヒント",
+				"hero": "ヒーロー",
+				"language": "言語",
+				"loading": "ヒントを読み込み中…",
+				"lobby": "ロビーの条件",
+				"lobby-has": "含む",
+				"lobby-lacks": "含まない",
+				"lobby-pick": "種族を1つ以上選んでください",
+				"lobby-summary-has": "これらの種族がすべてロビーにいるときに表示：{{tribes}}",
+				"lobby-summary-lacks": "これらの種族がいずれもロビーにいないときに表示：{{tribes}}",
+				"nav-label": "ヒーローパワーのヒント",
+				"no-variants": "バリアントはありません。ヒーローやロビーによってこのパワーの使い方が変わるときに追加してください。",
+				"optional": "任意",
+				"outdated-title": "パワーが変更されました。ヒント{{value}}件は以前のテキスト向けに書かれています",
+				"pick-power": "ヒーローパワーを選ぶか、Ctrl+Kを押してください",
+				"power-changed": "パッチ{{patch}} - パワーが変更されました",
+				"power-count": "ヒーローパワー {{shown}} / {{total}}",
+				"powers-label": "ヒーローパワー",
+				"preview": "プレビュー",
+				"preview-app": "アプリ",
+				"preview-app-colors": "アプリの配色",
+				"preview-empty": "ヒントはここに表示されます",
+				"preview-game": "ゲーム内",
+				"preview-panel-title": "Firestoneのヒント",
+				"published": "ヒントを公開しました。数時間以内にアプリへ反映されます。",
+				"rewrite": "現在のテキストに合わせて書き直す",
+				"save": "保存して公開",
+				"search-label": "ヒーローパワーを検索",
+				"search-placeholder": "パワー、ヒーロー、カードテキスト",
+				"status-count": "ヒント{{value}}件",
+				"status-draft-kept": "下書きはこの端末に残しています",
+				"status-draft-saved": "下書きを端末に保存 - {{time}}",
+				"status-editing": "公開済みのヒントを編集中",
+				"status-new": "新しい下書き",
+				"status-none": "まだヒントなし",
+				"status-published": "公開済み",
+				"status-publishing": "公開中…",
+				"status-restored": "未保存の下書きを復元しました",
+				"status-update": "更新が必要",
+				"subtitle": "バトルグラウンドでヒーローパワーにマウスを重ねると表示されるヒント",
+				"tip": "ヒント",
+				"tip-hint": "ゲーム内とアプリに表示",
+				"tip-placeholder": "このパワーをどう使うとよいですか？",
+				"title": "ヒーローパワーのヒント",
+				"used-by": "使用者：{{heroes}}",
+				"variant-hero": "{{hero}}のみ",
+				"variant-lobby-empty": "ロビー条件",
+				"variant-lobby-has": "ロビーに{{tribes}}",
+				"variant-lobby-lacks": "ロビーに{{tribes}}なし",
+				"variants": "バリアント",
+				"variants-hint": "条件に合うとき、基本のヒントの代わりに表示されます",
+				"write-basic": "+ 基本のヒントを書く",
+				"write-basic-hint": "プレイヤーがこのパワーにマウスを重ねるたびに表示されます",
+				"your-tips": "あなたのヒント",
+				"your-tips-hint": "ここに表示されるのはあなただけです。"
+			},
+			"nav-label": "貢献",
+			"trinkets": {
+				"nav-label": "装飾品"
+			},
+			"unavailable": {
+				"body": "貢献は承認されたアカウントのみ利用できます。貢献者になるには、アカウントメニューのアカウントIDをFirestoneチームまで送ってください。",
+				"home": "Firestoneに戻る",
+				"title": "このセクションはお使いのアカウントでは利用できません"
+			}
+		},
+		"downloads": {
+			"hero": {
+				"badge": "最も安定したバージョン",
+				"cta": "Firestoneをダウンロード",
+				"step-1-title": "インストール",
+				"step-2-text": "いつも通りゲームを起動します。",
+				"step-2-title": "ハースストーンを起動",
+				"step-3-text": "Firestoneが自動で記録を始めます。",
+				"step-3-title": "プレイ",
+				"platform": "無料 - Windows PC - Overwolf経由でインストール"
+			},
+			"standalone": {
+				"skip": "Overwolfをインストールしたくないですか？"
+			},
+			"phone": {
+				"copied": "リンクがコピーされました",
+				"copy": "ダウンロードリンクをコピー",
+				"note": "FirestoneはWindows PCでハースストーンと同時に使うアプリです。リンクを保存して、PCで開いてください。"
+			}
+		},
+		"premium": {
+			"apps-note": "Firestoneでこのアカウントにサインインするか、「設定」>「アカウント」で連携してください。",
+			"checkout": {
+				"cancel": "購入をキャンセルしました。請求はありません。",
+				"failed": "購入画面を開けませんでした。しばらくしてからもう一度お試しください。",
+				"success-done": "完了しました。アカウントでプレミアムが有効です。",
+				"success-pending": "Firestoneを支援していただきありがとうございます。支払いを確認中で、数分以内にここにプレミアムが表示されます。"
+			},
+			"status-error": "現在、サブスクリプションを確認できませんでした。しばらく待ってページを更新してください。",
+			"allowances": {
+				"ads-free": "あり",
+				"ads-premium": "なし",
+				"everywhere": "すべての場所",
+				"feature": "機能",
+				"free": "無料",
+				"lead": "アプリ内の統計は無料、オーバーレイの統計は1日あたりの無料回数で利用可能",
+				"per-day": "{{value}}回/日",
+				"per-week": "{{value}}回/週",
+				"premium": "プレミアム",
+				"rows": {
+					"ads": "アプリ内およびサイト上の広告",
+					"discover": "発見オーバーレイ",
+					"draft": "ドラフトオーバーレイ",
+					"hero-selection": "ヒーロー選択オーバーレイ",
+					"mulligan": "マリガンガイド",
+					"quests": "クエスト統計",
+					"stats": "統計とメタ分析",
+					"timewarped": "時渡カードの統計",
+					"trinkets": "装飾品統計"
+				},
+				"stats-free": "すべての統計",
+				"stats-premium": "すべての統計、カードとアーキタイプの詳細な内訳付き",
+				"unlimited": "無制限"
+			},
+			"sections": {
+				"battlegrounds": {
+					"items": {
+						"post-match-stats": {
+							"screenshots": {
+								"battles": {
+									"alt": "各戦闘のシミュレーションによる勝敗確率と、ターンごとの自分の勝率を表示したバトルグラウンドの戦闘一覧",
+									"caption": "各戦闘の勝敗確率を確認"
+								},
+								"live": {
+									"alt": "試合中のバトルグラウンドのライブ統計。ターンごとのあなたの陣地と各プレイヤーの体力を表示",
+									"caption": "試合中のライブ統計"
+								}
+							}
+						},
+						"remote-sim": {
+							"screenshots": {
+								"sim": {
+									"alt": "戦闘中に陣地の上に勝利・引き分け・敗北の確率を表示するシミュレーションオーバーレイ",
+									"caption": "各戦闘の勝利・引き分け・敗北の確率"
+								}
+							}
+						},
+						"trinket-stats": {
+							"screenshots": {
+								"shop": {
+									"alt": "各装飾品の上部に表示される平均順位とピック率を含むバトルグラウンドの装飾品ショップ",
+									"caption": "各装飾品の平均順位とピック率"
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"ads": {
+			"close": "広告を閉じる",
+			"label": "広告",
+			"muted": "ミュート",
+			"remove": "広告を除去"
+		},
+		"docs": {
+			"images": {
+				"premium-code-checkout": "「Coupon/Gift Card」欄があるTebexの決済ページ"
+			},
+			"pages": {
+				"premium-code": {
+					"blurb": "1ヶ月のTebexプランでプレミアムコードを引き換える。",
+					"intro": "<p>FirestoneのPremiumコードを利用するには：</p><ul><li>Premiumページを開きます。<ul><li>アプリでは、メインウィンドウの左下にある金色のハートの「Premium」ボタン、または上部のPremiumに登録するボタンをクリックします。</li><li>ウェブサイトでは、上部の「Premium」をクリックします。</li></ul></li><li>Tebexの1か月Premiumプランを選択します。</li><li>Tebexのページで、受け取ったコードを「Coupon/Gift Card」欄に入力します。</li></ul>",
+					"multiple-uses": "<p>一部のコードは、連続する複数の月で繰り返し利用できます。</p>",
+					"subtitle": "FirestoneのPremiumコードを利用するには、Premiumページを開き、Tebexの1か月プランを選択して「Coupon/Gift Card」欄にコードを入力します。",
+					"title": "プレミアムコードの引き換え方法"
+				}
+			}
+		},
+		"footer": {
+			"links": "サイトリンク",
+			"tagline": "ハースストーンの無料コンパニオンアプリ。デッキトラッカー、オーバーレイ、バトルグラウンドと闘技場の統計を利用できます。Blizzard Entertainmentとは提携していません。"
+		},
+		"help": {
+			"contact": "まだ行き詰まっていますか？Discordで質問してください",
+			"discord": "Discordで質問する",
+			"guides": "ガイド",
+			"no-results": "{{query}}に一致するものはありません。",
+			"search": "ガイドと質問を検索",
+			"subtitle": "Firestoneの設定方法と、遭遇する可能性のある最も一般的な問題のヘルプガイドを見る",
+			"title": "ヘルプ",
+			"troubleshooting": "トラブルシューティング"
+		},
+		"home": {
+			"features": {
+				"lede": "Firestoneはオーバーレイで統計を表示するので、Alt+Tabをする必要がありません",
+				"title": "ゲーム内で直接統計を見る"
+			},
+			"free": {
+				"premium": "プレミアムを見る",
+				"text": "アプリ内の統計は無料で、オーバーレイの統計は1日あたりの無料利用回数があります。プレミアムでは無制限の利用、広告の削除、開発者支援が提供されます",
+				"title": "無料で入手"
+			},
+			"glance": {
+				"all-classes": "全クラス",
+				"all-heroes": "全てのヒーロー",
+				"arena": "闘技場のクラス",
+				"avg-place": "平均順位",
+				"decks": "ベストデッキ",
+				"decks-scope": "レジェンド - 過去3日間",
+				"format": "フォーマット",
+				"games": "{{value}}試合",
+				"heroes": "バトルグラウンドのヒーロー",
+				"hsguru": "HS Guruの完全なメタ情報",
+				"lede": "Firestoneプレイヤーが追跡した試合から。",
+				"standard": "スタンダード",
+				"title": "現在のメタを一覧で",
+				"wild": "ワイルド",
+				"win-rate": "勝率"
+			},
+			"hero": {
+				"best-hero": "最高のバトルグラウンドヒーロー",
+				"browse": "メタをチェック",
+				"champions": "2026年世界王者のOTGxhhをはじめ、世界チャンピオンも愛用しています。",
+				"download": "Windows向けにダウンロード",
+				"shot-battlegrounds": "バトルグラウンドでのFirestone：ミニオン一覧、セッションの概要、APM、ロビーに登場する種族",
+				"shot-constructed": "対戦画面の横に表示された構築戦用デッキトラッカー",
+				"subtitle": "構築戦、闘技場、バトルグラウンドの高度な機能を使って、対戦中にデッキや統計を確認できます。コレクションや実績の管理、リプレイの視聴も1つのアプリで行えます。",
+				"title": "無料のHearthstoneコンパニオン"
+			},
+			"page-title": "Firestone - 無料のHearthstoneコンパニオン"
+		},
+		"monitoring": {
+			"games-played": {
+				"all-total": "合計",
+				"display-compare": "比較",
+				"display-label": "表示",
+				"display-stacked": "積み上げ",
+				"display-total": "合計",
+				"document-title": "対戦数 – Firestone",
+				"empty-range": "選択した範囲にデータがありません",
+				"from": "から",
+				"kpi-change": "7日前からの変更",
+				"kpi-last-day": "{{unit}}、最終日",
+				"kpi-peak": "最多の日",
+				"kpi-total": "期間合計",
+				"load-error": "対戦数のデータを読み込めませんでした。",
+				"loading": "ゲームデータを読み込み中…",
+				"metric-games": "対戦数",
+				"metric-label": "Y軸",
+				"metric-players": "プレイヤー",
+				"metric-time": "プレイ回数",
+				"modes-label": "ゲームモード",
+				"page-lead": "Firestoneが記録した1日ごとの対戦数を、ゲームモード別に表示します。",
+				"page-title": "対戦数",
+				"regions-label": "地域",
+				"resolution-daily": "日毎の値表示",
+				"resolution-monthly": "月間合計を表示中（選択された期間が180日を超えています）。",
+				"resolution-players-average": "各集計期間について、1日あたりの平均プレイヤー数を表示します。",
+				"resolution-weekly": "週間合計を表示中（選択された期間が45日を超えています）。",
+				"split-label": "内訳",
+				"split-mode": "ゲームモード",
+				"split-region": "地域",
+				"to": "へ",
+				"unit-games": "試合数",
+				"unit-players": "プレイヤー",
+				"unit-time": "プレイ時間（時間）"
+			}
+		},
+		"nav": {
+			"close-menu": "メニューを閉じる",
+			"menu": "メニュー",
+			"modes": "ゲームモード"
+		},
+		"pages": {
+			"arena-cards": {
+				"title": "闘技場のカード"
+			},
+			"arena-classes": {
+				"title": "闘技場のクラス"
+			},
+			"bg-cards": {
+				"lede": "酒場で購入できる各カードが最終順位に与える影響を見る",
+				"title": "バトルグラウンドのカード"
+			},
+			"bg-comp": {
+				"addons-subtitle": "編成が整ってから取ると役立つミニオン",
+				"advice-coming-soon": "この編成のプレイガイドは近日公開予定です。",
+				"back": "すべての編成",
+				"boards-lede": "この編成で勝利した陣地",
+				"boards-locked-text": "すべての編成の陣地例をご覧いただけます。",
+				"boards-locked-title": "陣地例はPremiumで利用できます",
+				"by": "作成：{{author}} · 更新：{{date}}",
+				"core-subtitle": "この編成の強みを引き出すために重要なミニオン",
+				"cycles-subtitle": "編成が整ったら購入して売却するミニオン",
+				"not-found": "現在のフィルターでは、この編成は表示されません。",
+				"premium-lock": "プレミアム",
+				"see-premium": "プレミアムを見る"
+			},
+			"bg-comps": {
+				"comps-by": "編成の作成者",
+				"difficulty-any": "任意の難易度",
+				"difficulty-label": "難易度",
+				"empty": "現在のフィルターに一致する編成はありません。",
+				"lede": "トッププレイヤーが紹介・評価する、今のパッチでおすすめの編成。",
+				"open": "{{name}}を表示",
+				"title": "バトルグラウンドの構成"
+			},
+			"bg-dark-gifts": {
+				"lede": "トッププレイヤーが選ぶ悪夢の恵みと、その結果を確認できます",
+				"title": "悪夢の恵み"
+			},
+			"bg-hero": {
+				"avg-placement": "平均順位",
+				"games": "試合",
+				"hero-power": "ヒーローパワー: {{value}}",
+				"pick-rate": "ピック率",
+				"sections": "ヒーローの項目",
+				"tier-tooltip": "現在のフィルターによるTier {{value}}"
+			},
+			"bg-heroes": {
+				"empty": "お探しのヒーローは見つかりませんでした。",
+				"games": "試合",
+				"intro-cta": "Firestoneを無料で入手",
+				"intro-hide": "このメッセージを非表示にする",
+				"intro-text": "これらの数値はFirestoneアプリによって追跡された試合から得られたものです。プレイ中に直接情報を確認するには、アプリをインストールしてください。",
+				"intro-title": "FirestoneプレイヤーによるHearthstoneの統計",
+				"note": "金色の4本のバーは上位4位の成績を示します。ヒーローを選択すると、酒場をグレードアップしたターンや悪夢の恵みの統計を確認できます。",
+				"placements-header": "最終順位",
+				"tier-note-A": "強力なピック",
+				"tier-note-B": "堅実なピック",
+				"tier-note-C": "状況に応じたピック",
+				"tier-note-D": "弱いピック",
+				"tier-note-E": "可能であれば避けるべき",
+				"tier-note-S": "今パッチのトップヒーロー",
+				"tier-note-top": "今パッチのトップヒーロー",
+				"title": "バトルグラウンドのヒーロー"
+			},
+			"constructed-cards": {
+				"title": "構築戦のカード"
+			}
+		}
+	},
+	"app": {
+		"battlegrounds": {
+			"hero-power-tips": {
+				"variant-hero": "{{hero}}のみ"
+			},
+			"personal-stats": {
+				"hero-details": {
+					"tabs": {
+						"tavern-timings": "酒場のタイミング"
+					},
+					"brackets": {
+						"all": "全プレイヤー",
+						"chip-tooltip": "この線の表示・非表示を切り替える",
+						"empty": "このヒーローのデータはまだありません",
+						"period-tooltip": "金色の線に含める自分の試合を選びます。各グループの線には常に最新の全体統計が使われます。",
+						"top": "トップ{{value}}%"
+					},
+					"stats": {
+						"everyone": "全員",
+						"you": "あなた"
+					}
+				},
+				"average-placement": "平均順位",
+				"highest-rating": "最高レーティング",
+				"matches": "試合数",
+				"placements": "順位",
+				"rating": {
+					"auto-region": "最新のゲームの地域である{{value}}を表示します。上のフィルターで別の地域を選択してください。"
+				},
+				"time-played": "プレイ回数",
+				"top-4": "トップ 4"
+			},
+			"tavern-timings": {
+				"compare-heroes-tooltip": "MMR上位25%のうち、1位または2位で終わったプレイヤー: {{hero}} 対 全ヒーロー",
+				"compare-mmr": "MMR",
+				"compare-mmr-tooltip": "MMR上位10% 対 下位50%",
+				"compare-winners": "勝者",
+				"compare-winners-tooltip": "MMR上位25%のうち、1位または2位で終わったプレイヤー 対 その他",
+				"group-bottom-50": "下位50%",
+				"group-others": "3〜8位",
+				"group-top-10": "上位10%",
+				"group-winners": "1〜2位",
+				"hover": {
+					"now": "現在",
+					"reach-title": "{{hero}}がティア{{tier}}に到達するとき",
+					"title": "{{hero}}：グレード{{tier}} → {{next}}"
+				},
+				"legend-left": "左: {{group}}",
+				"legend-right": "右: {{group}}",
+				"never": "なし",
+				"no-data": "このフィルターでは、このヒーローの酒場統計がまだありません。",
+				"openings-curve-header": "グレード2・3・4に上げたターン",
+				"played": "プレイ数",
+				"reach-cell-tooltip": "ターン{{turn}}のTier {{tier}} · {{games}}試合<br/>平均順位は{{avg}}。<br/>ターン{{turn}}にまだ残っている上位25%のプレイヤー: {{reference}}。",
+				"reach-column-header": "到達ターン",
+				"reach-legend-better": "順位が良い",
+				"reach-legend-never": "未到達: そのティアに到達した全員との比較",
+				"reach-legend-worse": "順位が悪い",
+				"reach-never": "未到達",
+				"reach-never-tooltip": "Tier {{tier}}に到達せず - {{games}}試合<br/>平均順位は{{avg}}。Tier {{from}}に到達した全試合の{{reference}}との比較。",
+				"reach-row": "ティア{{from}} → {{to}}",
+				"reach-subtitle": "MMR上位25% - そのターンに残っている上位25%全員との順位差",
+				"reach-title": "各ティアへの到達目安",
+				"recommended-best": "最良",
+				"recommended-curves-title": "おすすめのカーブ",
+				"recommended-delta-header": "平均比",
+				"recommended-delta-tooltip": "このカーブの平均順位を、平均（{{group}}）と比較した差。",
+				"recommended-most-played": "最多",
+				"takeaway-ahead-text": "ターン{{turn}}にティア{{tier}}以上なのは{{a}}%で、比較対象は{{b}}%。",
+				"takeaway-ahead-title": "ターン{{turn}}で先行",
+				"takeaway-behind-title": "ターン{{turn}}で遅れ",
+				"takeaway-hold-range-title": "ターン{{from}}–{{to}}：据え置きが多い",
+				"takeaway-hold-title": "ターン{{turn}}：据え置きが多い",
+				"takeaway-level-range-title": "ターン{{from}}–{{to}}：グレードを上げる割合が高い",
+				"takeaway-level-title": "ターン{{turn}}：グレードを上げる割合が高い",
+				"takeaway-points": "{{value}} pt",
+				"takeaway-upgrade-text": "ターン{{turn}}: ティア{{from}}の{{a}}%がティア{{to}}へ進み、比較対象は{{b}}%。",
+				"takeaways-none": "2つのグループに明確な差はありません。",
+				"takeaways-title-heroes": "{{hero}}の勝者が違う点",
+				"takeaways-title-mmr": "上位プレイヤーが違う点",
+				"takeaways-title-winners": "勝者が違う点",
+				"tier-mix-title": "ターンごとの酒場ティア",
+				"tier-mix-tooltip-end-of-turn": "ターン終了時のティア",
+				"tier-mix-tooltip-from-tier": "ティア{{from}} → {{to}}",
+				"tier-mix-tooltip-games": "プレイヤー",
+				"tier-mix-tooltip-title": "ターン{{turn}}：生存中のプレイヤー",
+				"tier-mix-tooltip-upgraded": "このターンにアップグレード",
+				"board-all": "すべて",
+				"board-all-tooltip": "陣地の強さに関係なく、すべてのプレイヤー",
+				"board-avg": "平均",
+				"board-avg-tooltip": "試合のその時点で、陣地のミニオンの合計能力値が、同じヒーローの25〜75パーセンタイルに入るプレイヤー",
+				"board-label": "陣地",
+				"board-strong": "強力",
+				"board-strong-tooltip": "試合のその時点で、陣地のミニオンの合計能力値が、同じヒーローの上位25%に入るプレイヤー",
+				"board-weak": "弱い",
+				"board-weak-tooltip": "試合のその時点で、陣地のミニオンの合計能力値が、同じヒーローの下位25%に入るプレイヤー",
+				"compare-label": "比較",
+				"level-rate-from-row": "から",
+				"level-rate-legend": "ターン開始時に最も多かった酒場グレードのプレイヤーを対象としています",
+				"level-rate-title": "ターンごとのグレードアップ率",
+				"reach-all-boards": "すべてのボード"
+			},
+			"compositions": {
+				"columns": {
+					"timewarped-cards": "時渡カード"
+				},
+				"contributors": {
+					"credentials": "ランキング1位を複数回獲得"
+				}
+			},
+			"dark-gift-picks": {
+				"games-range": "試合: {{range}}",
+				"gift-tooltip": "{{name}}：提示時のピック率{{pickRate}}%、影響度{{impact}}（提示{{offers}}回）",
+				"no-data": "これらのフィルターではまだ悪夢の恵みの統計はありません。",
+				"phase-all": "全ターン",
+				"phase-early": "序盤",
+				"phase-late": "終盤",
+				"phase-mid": "中盤",
+				"popularity-title": "人気度と影響度",
+				"popularity-tooltip": "各点は1,000回以上提示された悪夢の恵みを表します。右にあるほど提示時に選ばれやすく、上にあるほど同じターンに選択した他のプレイヤーよりよい順位で終えています。",
+				"quadrant-overlooked": "過小評価：選ばれにくいが順位がよい",
+				"quadrant-popular-better": "人気があり、順位もよい",
+				"quadrant-popular-no-gain": "過大評価: 人気があるが、順位の向上はない",
+				"quadrant-rare-worse": "選ばれにくく、順位も悪い",
+				"turn-by-turn-title": "ターンごとの統計",
+				"turn-by-turn-tooltip": "ピック率：3つの選択肢に提示されたときに、その恵みが選ばれた割合。<br/>影響度：そのターンに選んだプレイヤーの平均最終順位から、同じターンに悪夢の恵み発見で選択した全プレイヤーの平均最終順位を引いた値。"
+			},
+			"dark-gift-timings": {
+				"all-heroes-fallback": "{{hero}}の試合がまだ不足しているため、全ヒーローを表示します。",
+				"compare-heroes-tooltip": "トップ10% MMR: {{hero}} 対 全ヒーロー",
+				"delta-header": "生存プレイヤーとの比較",
+				"delta-tooltip": "このタイミングで使用した場合の平均順位を、2回目の使用時点で生存していたグループ（{{group}}）の全プレイヤーと比較します。",
+				"grid-cell-tooltip": "ターン{{turn}}での{{use}}：{{games}}試合<br/>平均最終順位：{{avg}}。<br/>ターン{{turn}}に生存していた同じグループのプレイヤー：{{reference}}。",
+				"grid-column-header": "ターン",
+				"grid-subtitle": "MMR上位25%。悪夢の恵みを使ったターンについて、そのターンに生存していた全プレイヤーと比較します。",
+				"grid-title": "悪夢の恵み発見を使うタイミング",
+				"histogram-never": "この回まで使用しなかったプレイヤー：{{value}}%",
+				"in-game-histogram-title": "プレイヤーが{{use}}を行ったターン",
+				"in-game-timings-source": "1回目と2回目の使用、{{group}}",
+				"in-game-yours-so-far": "自分が使ったターン：{{turns}}",
+				"no-data": "現在のフィルターでは、このヒーローの悪夢の恵みの統計はまだありません。",
+				"recommended-subtitle": "1回目と2回目に使用したターン（{{group}}）。",
+				"recommended-title": "推奨タイミング",
+				"takeaway-ahead-text": "ターン{{turn}}終了までに少なくとも1回使った割合は{{a}}%、比較対象では{{b}}%です。",
+				"takeaway-ahead-title": "ターン{{turn}}までに悪夢の恵みを1回以上使った割合が高い",
+				"takeaway-behind-title": "ターン{{turn}}までに悪夢の恵みを1回以上使った割合が低い",
+				"takeaway-earlier-range-title": "ターン{{from}}–{{to}}：悪夢の恵みを使う割合が高い",
+				"takeaway-earlier-title": "ターン{{turn}}：悪夢の恵みを使う割合が高い",
+				"takeaway-later-range-title": "ターン{{from}}–{{to}}：悪夢の恵みを使う割合が低い",
+				"takeaway-later-title": "ターン{{turn}}：悪夢の恵みを使う割合が低い",
+				"takeaway-use-text-1": "ターン{{turn}}、残り1回で使用した割合：{{a}}%（比較対象：{{b}}%）。",
+				"takeaway-use-text-2": "ターン{{turn}}、残り2回で1回使用した割合：{{a}}%（比較対象：{{b}}%）。",
+				"takeaway-use-text-3": "ターン{{turn}}、残り3回で1回使用した割合：{{a}}%（比較対象：{{b}}%）。",
+				"takeaways-title-heroes": "上位プレイヤーが違う点",
+				"third-use": "3回目を使ったターンの中央値：上位10%は{{high}}、下位50%は{{low}}。",
+				"use-1": "1回目の使用",
+				"use-2": "2回目の使用",
+				"use-3": "3回目の使用",
+				"uses-left-title": "ターンごとの悪夢の恵み発見の残り使用回数",
+				"uses-left-tooltip-from": "残り{{value}}回",
+				"uses-left-tooltip-groups": "ターン終了時の残り使用回数（{{a}} - {{b}}）",
+				"uses-left-tooltip-used": "今ターンに使用した"
+			},
+			"perfect-games": {
+				"all-perfect": "すべて完璧",
+				"header-board": "最終ボード",
+				"header-composition": "構成",
+				"header-rating": "レーティング",
+				"header-tribes": "ロビーの種族"
+			},
+			"strategies": {
+				"written-by-top-player": "トッププレイヤーが作成"
+			},
+			"tier-list": {
+				"header-your-position": "あなたの平均",
+				"impact-needs-turn": "影響はカードがプレイされるターンに依存します。ターンフィルターでターンを選択して確認してください。",
+				"quests-empty-subtitle": "現在のバトルグラウンドではクエストが登場しないか、この条件に一致する対戦がまだありません。",
+				"quests-empty-title": "クエスト統計なし"
+			}
+		},
+		"replay-viewer": {
+			"action-view": {
+				"deck-change": "デッキを{{before}}から{{after}}へ - {{cost}}マナ",
+				"top-taken": "前半を採用",
+				"turn-source": "ターン{{turn}} - {{source}}"
+			},
+			"bg": {
+				"anomaly": "異常",
+				"combat": "戦闘",
+				"combat-details": "手順",
+				"combat-end": "終了",
+				"combat-start": "開始",
+				"combat-summary": "概要",
+				"combat-vs": "{{hero}}との戦闘",
+				"damage": "{{n}}ダメージ",
+				"discover": "発見",
+				"eliminated": "脱落",
+				"empty-board": "盤面にミニオンはいません",
+				"empty-shop": "バーテンダー・ボブは何も売っていません",
+				"end": "終了",
+				"events": "イベント",
+				"game-info": "試合情報",
+				"gold": "ゴールド",
+				"health-graph": "プレイヤーの体力",
+				"hero-selection": "ヒーロー選択",
+				"mmr": "レート",
+				"picked": "選択",
+				"place": {
+					"1": "1位",
+					"2": "2位",
+					"3": "3位",
+					"4": "4位",
+					"5": "5位",
+					"6": "6位",
+					"7": "7位",
+					"8": "8位"
+				},
+				"recruit": "雇用",
+				"result": {
+					"lost": "負け",
+					"tied": "引き分け",
+					"won": "勝ち"
+				},
+				"round": "ラウンド{{n}}",
+				"rounds": "ラウンド",
+				"run": "ラウンド",
+				"tavern-opens": "ラウンド{{n}}：酒場が開く",
+				"tier": "酒場レベル",
+				"tribes": "この試合の種族",
+				"versus": "対",
+				"activates": "{{card}}が発動",
+				"back-to-summary": "要約に戻る",
+				"choice": "選択",
+				"chose-from": "{{n}}枚から{{card}}を選択",
+				"damage-from": "ティア{{tier}} + ミニオン{{n}}体",
+				"damage-from-one": "ティア{{tier}} + ミニオン1体",
+				"discover-dark-gift": "ダークギフト",
+				"discover-greater-trinket": "上級装飾品",
+				"discover-lesser-trinket": "下級装飾品",
+				"draw-source": "{{source}}から",
+				"draws": "{{cards}}を得る",
+				"end-title": "ゲーム終了",
+				"event-discover": "発見",
+				"final-board": "最終ボード",
+				"game": "ゲーム",
+				"health": "体力",
+				"hero": "ヒーロー",
+				"lobby": "ロビー",
+				"minutes": "{{n}}分",
+				"mode": "モード",
+				"mode-solo": "バトルグラウンド - ソロ",
+				"next": "次:",
+				"offer-from": "{{source}}からの{{title}}",
+				"other-players": "他のプレイヤー",
+				"place-label": "順位",
+				"power-replaces": "{{power}}が{{from}}を{{to}}に置き換え",
+				"power-summons": "{{power}}が{{to}}を召喚",
+				"quest-progress": "進行: {{n}}/{{total}}",
+				"quest-reward": "報酬",
+				"restart": "ヒーロー選択からやり直す",
+				"round-vs": "ラウンド{{n}} 対 {{hero}}",
+				"rounds-count": "{{n}}ラウンド",
+				"sold-effect": "{{card}}が誘発",
+				"stat": {
+					"total-stats": "ステータス合計",
+					"triples": "トリプル",
+					"won": "勝利ラウンド"
+				},
+				"step-of": "ステップ {{n}} / {{total}}",
+				"step-through": "戦闘を1手ずつ見る",
+				"tap-to-close": "外側をタップして閉じる",
+				"uses-card": "{{card}}を使用",
+				"you": "自分"
+			},
+			"hero-strip": {
+				"locked": "{{count}}ロック",
+				"playing": "プレイ中"
+			},
+			"momentum": {
+				"title": "試合の流れ"
+			},
+			"story-panel": {
+				"filter": "ストーリーを絞り込む",
+				"hint": "行をクリックすると、その位置に移動します",
+				"key-moments": "重要な場面",
+				"title": "イベント",
+				"turn-title": "ターン{{turn}} - {{side}}"
+			},
+			"story": {
+				"a-card": "カード",
+				"a-card-capitalized": "カード",
+				"a-secret": "秘策",
+				"badge": {
+					"choice": "選択",
+					"forge": "鍛造",
+					"trade": "交換"
+				}
+			},
+			"turn": {
+				"opponent": "対戦相手のターン"
+			},
+			"view-toggle": {
+				"action": "アクション表示",
+				"board": "盤面",
+				"label": "表示"
+			},
+			"banner": {
+				"dismiss": "閉じる"
+			},
+			"header": {
+				"switch-to-old": "以前のビューアに切り替え"
+			},
+			"swipe-hint": {
+				"next": "左にスワイプして次のステップ",
+				"ok": "了解",
+				"previous": "右にスワイプして前のステップ",
+				"title": "スワイプでリプレイを進める"
+			}
+		},
+		"arena": {
+			"card-stats": {
+				"header-picked": "選択済み",
+				"header-your-deck": "自分のデッキ"
+			},
+			"class-tier-list": {
+				"header-placements": "順位"
+			},
+			"deck-details": {
+				"deck-title": "デッキ - {{value}}枚のカード",
+				"option-header": "オプション {{value}}"
+			},
+			"draft": {
+				"close-tracker-tooltip": "ドラフトトラッカーを非表示にします。設定から再表示できます。",
+				"draft-title": "ドラフト",
+				"no-data-tooltip": "データが不足しています"
+			},
+			"legendaries": {
+				"avg-wins": "平均勝利数",
+				"avg-wins-tooltip": "このレジェンドカードを選んだランの最終勝利数の平均",
+				"comes-with": "セット内容",
+				"empty-error-text": "読み込めませんでした。数分後に再度お試しください。",
+				"empty-error-title": "レジェンドカードの統計を表示できません",
+				"empty-mode-text": "レジェンドカードのセットは闘技場と地下闘技場でのみ集計されます。モードを切り替えてご確認ください。",
+				"empty-mode-title": "このモードのデータはありません",
+				"empty-text": "集計期間を長くするか、別のクラスを選ぶか、検索条件をクリアしてください。",
+				"empty-title": "これらのフィルターのデータはありません",
+				"hide-low-data": "閾値以下のデータを隠す",
+				"hide-low-data-tooltip": "提示回数が{{value}}回未満のレジェンドカードを非表示にします。過小評価されている順に並べ替えた場合は、勝利数の多いランでの提示回数が{{value}}回未満のカードも非表示になります。",
+				"legendaries-count": "レジェンダリー",
+				"legendary-picks": "レジェンダリーのピック",
+				"low-data": "データが少ない",
+				"low-data-tooltip": "提示回数が{{value}}回未満",
+				"offered": "提示",
+				"pick-rate": "ピック率",
+				"pick-rate-high-wins-tooltip": "{{value}}勝以上のランでのピック率（提示{{offers}}回）。全体よりピック率が高い場合は緑、低い場合は赤で表示します。",
+				"pick-rate-tooltip": "提示されたときに、このレジェンドカードが選ばれた割合です。",
+				"sort": {
+					"avg-wins": "並べ替え: 平均勝利数",
+					"name": "並べ替え: 名前",
+					"offered": "並べ替え: 提供回数",
+					"pick-rate": "並べ替え: ピック率",
+					"pick-rate-high-wins": "並べ替え：勝利数の多いランでのピック率",
+					"pick-rate-high-wins-gap": "並べ替え：過小評価されている順"
+				},
+				"tab": "レジェンド"
+			},
+			"runs": {
+				"in-draft": "ドラフト中"
+			}
+		},
+		"cards": {
+			"assemble-base-header": "基本ミニオン - 全て{{value}}種類",
+			"assemble-left-part": "左側",
+			"assemble-right-part": "右側",
+			"assemble-seen-tooltip": "提示率：ベースの選択肢にこのミニオンが提示された割合",
+			"assemble-show-all": "全{{value}}種類のミニオンを表示",
+			"assemble-show-less": "表示を減らす",
+			"class-filter-placeholder": "クラス",
+			"class-header": "クラス",
+			"discover-filters": {
+				"all-costs": "すべてのコスト",
+				"all-formats": "すべて",
+				"all-rarities": "すべてのレアリティ",
+				"cost": "{{value}} マナ",
+				"rarity-common": "コモン",
+				"rarity-epic": "エピック",
+				"rarity-legendary": "レジェンド",
+				"rarity-rare": "レア",
+				"standard-only": "スタンダードのみ"
+			},
+			"no-card-matches": "これらのフィルターに一致するカードはありません",
+			"search-card-placeholder": "カードを検索…"
+		},
+		"collection": {
+			"card-back": {
+				"not-owned": "所有していません",
+				"owned": "所有済み"
+			},
+			"card-versions": {
+				"diamond": "ダイアモンド",
+				"golden": "ゴールデン",
+				"normal": "通常",
+				"owned": "{{value}} 枚所有",
+				"signature": "シグネチャー",
+				"title": "バージョン"
+			},
+			"sets": {
+				"golden": "ゴールデン",
+				"owned": "所有済み"
+			}
+		},
+		"decktracker": {
+			"deck-details": {
+				"deck-list-title": "デッキリスト"
+			},
+			"deck-summary": {
+				"created-short": "作成：{{value}}",
+				"few-games-tooltip": "{{value}} 試合未満のため、データは完全には信頼できません",
+				"games-many": "{{value}} 試合",
+				"games-one": "1試合"
+			},
+			"deckbuilder": {
+				"average-cost": "平均コスト",
+				"cards-to-go": "残り{{value}}枚",
+				"craft-cost-tooltip": "未所持のカードを1枚作成するのに必要な魔素",
+				"deck-complete": "デッキが完成しました",
+				"drafts-continue": "続行",
+				"drafts-delete": "この下書きを削除",
+				"drafts-title": "デッキの下書き",
+				"dust-to-craft": "作成に必要な魔素",
+				"format-label": "フォーマット",
+				"issue-too-many-cards": "{{value}}枚多すぎます",
+				"issue-too-many-copies": "{{value}}の枚数が上限を超えています",
+				"owned-only": "所持カードのみ",
+				"owned-only-tooltip": "所有しているカードのみを表示",
+				"rename-tooltip": "デッキの名前を変更"
+			},
+			"decks": {
+				"deck-count-many": "{{value}}個のデッキ",
+				"deck-count-one": "1つのデッキ"
+			},
+			"ladder-stats": {
+				"cell-tooltip": "{{games}}試合",
+				"matrix-title": "相手クラス別の勝率",
+				"turn-order-all": "先攻・後攻"
+			},
+			"matchup-info": {
+				"opponent-header": "対戦相手",
+				"title": "マッチアップ"
+			},
+			"meta": {
+				"deck": {
+					"added-cards-empty": "このデッキはコアリストにカードを追加しません",
+					"cards-count": "- {{value}}",
+					"removed-cards-empty": "このデッキはすべてのコアカードを使用します"
+				},
+				"details": {
+					"cards": {
+						"times-discovered-header": "発見回数",
+						"times-discovered-header-tooltip": "カードが発見された回数。",
+						"toss-hint": "50%を超える対戦でキープされていますが、キープすると勝率が下がります"
+					},
+					"overview": {
+						"best-matchups": "有利なマッチアップ",
+						"compared-with-archetype": "アーキタイプとの比較",
+						"core-only": "コアのみ",
+						"curve-tooltip": "{{count}}枚の{{cost}}コストのカード",
+						"games": "{{value}}試合",
+						"keep": "保持",
+						"keep-tooltip": "初期手札でこのカードをキープした場合に、デッキの平均勝率から何ポイント上がるかを示します",
+						"mana-curve": "マナカーブ",
+						"most-played-list": "最もプレイされたリスト",
+						"mulligan-advice": "マリガンのアドバイス",
+						"no-matchups": "まだ各クラスとの対戦試合が不足しています",
+						"no-mulligan": "まだマリガンデータが不足しています",
+						"no-variants": "アーキタイプのデッキを開いて、そのデッキリストを確認してください",
+						"share-header": "共有",
+						"toss": "交換",
+						"toss-tooltip": "{{keepRate}}%の対戦でキープされていますが、キープすると勝率が下がります",
+						"variant-header": "バリアント",
+						"variant-name": "バリアント {{value}}",
+						"variants": "バリアント",
+						"variants-legend": "試合数、アーキタイプにおける割合、勝率、およびコアリストと比較して追加されたカード（緑）または削除されたカード（赤）",
+						"variations-summary": "{{added}}枚のカードが追加され、{{removed}}枚のコアカードが削除されました",
+						"vs-core-header": "コアリストとの比較",
+						"worst-matchups": "不利なマッチアップ"
+					}
+				},
+				"dust-unit": "魔素",
+				"free-deck": "無料",
+				"games-label": "試合",
+				"low-sample-tooltip": "{{value}}試合未満: この勝率を鵜呑みにしないでください",
+				"overview-header": "概要"
+			},
+			"stats": {
+				"games": "試合",
+				"going-first": "先攻",
+				"on-the-coin": "後攻",
+				"time-played": "プレイ回数"
+			}
+		},
+		"global": {
+			"controls": {
+				"multiselect-remove": "削除"
+			},
+			"redesign": {
+				"locked-tooltip": "プレミアム機能: 購読するとアンロックできます",
+				"low-sample": "対戦数が少ない",
+				"low-sample-tooltip": "この統計データにはあまり試合がないため、情報を鵜呑みにしないでください",
+				"other": "その他",
+				"placement-bar-tooltip": "{{place}}位：全対戦の{{value}}%"
+			}
+		},
+		"lottery": {
+			"lottery": {
+				"stats": {
+					"aberrationsPlayed-label": "使用した異形",
+					"aberrationsPlayed-tooltip": "異形を使用するたびに{{pointsGained}}ポイントを獲得できます"
+				}
+			}
+		},
+		"replays": {
+			"class-icon-toggle": {
+				"class-icons": "クラスアイコン",
+				"hero-portraits": "ヒーローポートレート"
+			},
+			"list": {
+				"day-summary-rating": "この日の{{games}}試合でのレーティング変動",
+				"day-summary-record": "この日の{{games}}試合の勝敗"
+			}
+		},
+		"tavern-brawl": {
+			"average-mark-tooltip": "マークは、この酒場の喧嘩でのFirestoneユーザーの平均勝率（{{value}}%）を示します。",
+			"average-winrate": "平均勝率",
+			"buildable": "コレクションからトップデッキを構築できます",
+			"copy-deck": "デッキをコピー",
+			"few-games": "対戦数が少ない",
+			"games": "試合",
+			"started": "開始",
+			"top-decks": "トップデッキ"
+		}
+	},
+	"counters": {
+		"nzoth-dreams-end": {
+			"opponent": "対戦相手はこの試合中、断末魔ミニオンを{{value}}体召喚した。「夢の終焉ン=ゾス」のコストは{{cost}}"
+		},
+		"crash-of-thunder": {
+			"player": "このターンに自然呪文を{{value}}枚使用した。「雷鳴の轟き」のコストは{{cost}}"
+		},
+		"hodir": {
+			"opponent": "対戦相手が次にプレイするミニオン{{value}}体は8/8になる",
+			"player": "次に自分がプレイするミニオン{{value}}体は8/8になる"
+		},
+		"therazane": {
+			"opponent": "対戦相手が次に使うこれら{{value}}系統の呪文は2回発動する：{{schools}}",
+			"player": "次に自分が使うこれら{{value}}系統の呪文は2回発動する：{{schools}}"
+		}
+	},
+	"bgs-comp": {
+		"murloc_end_of_turn": "ターン終了時マーロック",
+		"quilboar_gem_spam": "宝石連打キルボア",
+		"undead_apm": "APMアンデッド",
+		"undead_eternal_knight": "永劫の騎士アンデッド",
+		"aberration_ooze": "ウーズ異形",
+		"beast_goldrinn's_blessing": "ゴールドリンの祝福の獣",
+		"demon_shop_buff": "酒場強化悪魔",
+		"dragon_end_of_turn": "ターン終了時効果ドラゴン",
+		"elemental_bonus_keyword": "ボーナスキーワードエレメンタル",
+		"elemental_deathrattle": "断末魔エレメンタル",
+		"mech_divine_shield": "聖なる盾メカ",
+		"murloc_spell": "呪文マーロック",
+		"quilboar_bonus_keyword": "ボーナスキーワードキルボア"
+	},
+	"archetype": {
+		"ammunae-druid": "アムネイドルイド",
+		"ammunae-nzoth-druid": "アムネインゾスドルイド",
+		"armor-warrior": "装甲ウォリアー",
+		"bbb-nzoth-handbuff-dk": "赤ンゾスハンドバフデスナイト",
+		"beast-attack-druid": "獣攻撃ドルイド",
+		"beast-druid": "獣ドルイド",
+		"bfu-nzoth-handbuff-dk": "レインボーンゾスハンドバフデスナイト",
+		"cthun-dh": "クトゥーンデーモンハンター",
+		"cthun-druid": "クトゥーンドルイド",
+		"cthun-priest": "クトゥーンプリースト",
+		"cthun-shaman": "クトゥーンシャーマン",
+		"cthun-warlock": "クトゥーンウォーロック",
+		"dragon-mage": "ドラゴンメイジ",
+		"dragon-warlock": "ドラゴンウォーロック",
+		"harold-cthun-warlock": "Haroldクトゥーンウォーロック",
+		"holy-paladin": "神聖パラディン",
+		"j-Lock": "Jウォーロック",
+		"mech-hunter": "メカハンター",
+		"medivh-priest": "メディヴプリースト",
+		"nzoth-druid": "ンゾスドルイド",
+		"nzoth-hunter": "ンゾスハンター",
+		"nzoth-mech-hunter": "ンゾスメカハンター",
+		"nzoth-priest": "ンゾスプリースト",
+		"nzoth-rogue": "ンゾスローグ",
+		"nzoth-warlock": "ンゾスウォーロック",
+		"nzoth-warrior": "ンゾスウォリアー",
+		"summoner-mage": "召喚師メイジ",
+		"void-cthun-dh": "虚無クトゥーンデーモンハンター",
+		"yogg-paladin": "ヨグパラディン",
+		"yshaarj-warrior": "ヤシャラージュウォリアー",
+		"zee-cthun-shaman": "ジークトゥーンシャーマン",
+		"ayaya-harold-rogue": "Ayaya Haroldローグ",
+		"bbb-vyranoth-dk": "ヴァイラノス血デスナイト",
+		"bfu-vyranoth-dk": "ヴァイラノスBFUデスナイト",
+		"bu-nzoth-dk": "ン＝ゾスBUデスナイト",
+		"deathrattle-druid": "断末魔ドルイド",
+		"ff-stego-herenn-dk": "ステゴ・ヘレンFFデスナイト",
+		"harold-blood-dk": "Harold血デスナイト",
+		"loh-cky-druid": "Loh CKYドルイド",
+		"nzoth-dh": "ン＝ゾスデーモンハンター",
+		"nzoth-paladin": "ン＝ゾスパラディン",
+		"unholy-nzoth-dk": "ン＝ゾス不浄デスナイト",
+		"uuu-nzoth-handbuff-dk": "ン＝ゾス不浄ハンドバフデスナイト",
+		"yogg-priest": "ヨッグ・プリースト",
+		"yogg-warlock": "ヨッグ・ウォーロック",
+		"yogg-warrior": "ヨッグ・ウォリアー"
+	},
+	"battlegrounds": {
+		"in-game": {
+			"dark-gifts": {
+				"reason": {
+					"relentless-deflector": "「容赦なきディフレクター」には「忍びやか」は提示されない"
+				},
+				"expired-folded": "提示終了：悪夢の恵み{{value}}個",
+				"group-last-chance": "最後のチャンス",
+				"group-later": "後日登場",
+				"group-open": "現在提示中",
+				"timings": "タイミング"
+			},
+			"minions-list": {
+				"card-count": "{{value}}枚のカード",
+				"compositions": {
+					"timewarped-header": "時渡カード",
+					"timewarped-header-tooltip": "入手できれば構成を強力に強化するレアな時渡カード"
+				}
+			},
+			"opponents": {
+				"last-fight-tooltip": "ターン{{turn}}、対{{hero}}：{{damage}}ダメージ",
+				"last-fights-title": "直近の戦闘",
+				"last-opponent-tag": "直近の対戦相手",
+				"leaderboard-list-title": "ロビー",
+				"mmr-unit": "レート",
+				"mmr-unknown-tooltip": "MMR不明: このプレイヤーは公開リーダーボードに見つかりませんでした",
+				"turn-short": "T{{value}}",
+				"win-streak": "{{value}}連勝"
+			},
+			"trinkets": {
+				"avg-place": "順位",
+				"bracket-all": "全プレイヤー",
+				"bracket-top-25": "上位25%のプレイヤー",
+				"picked": "ピック済み",
+				"stats-for": "{{value}}の統計情報。数値をホバーすると{{other}}が表示されます。"
+			}
+		},
+		"hero-selection": {
+			"recap": {
+				"adjusted-for-lobby": "種族やアノマリーなどの特殊設定を考慮",
+				"all-heroes": "破線: 全ヒーロー",
+				"average-short": "平均",
+				"combat-winrate": "戦闘勝率",
+				"game": "戦",
+				"game-plan": "立ち回り",
+				"games": "戦",
+				"last-played": "最終プレイ {{value}}",
+				"more-tips": "アプリ内にあと{{value}}件",
+				"no-recent-games": "最近の対戦なし",
+				"peak-range": "ピーク T{{from}}–{{to}}",
+				"peak-single": "ピーク T{{value}}",
+				"rating-per-game": "1戦あたりの評価",
+				"tip-patch": "パッチ {{value}}",
+				"top-4": "トップ4",
+				"tribes": "種族",
+				"turn": "T{{value}}",
+				"win": "勝利",
+				"you": "自分"
+			}
+		},
+		"hero-stats": {
+			"avg-position-details-tooltip-estimated-position": "推定順位",
+			"avg-position-details-tooltip-hero-average": "ヒーロー平均",
+			"avg-position-details-tooltip-lobby-tribes": "このロビーの種族",
+			"pick-rate-label": "選択率:",
+			"best-timings-title": "ベストタイミング",
+			"card-avg-place": "順位",
+			"card-pick-rate": "ピック率",
+			"card-your-games": "あなたの試合",
+			"placements-title": "順位",
+			"you-value": "自分：{{value}}"
+		},
+		"banned-tribes": {
+			"title-available": "ロビーの部族",
+			"title-banned": "登場しない種族"
+		},
+		"battle": {
+			"waiting-for-boards": "次の戦闘をシミュレーション中…",
+			"waiting-for-next-board": "次の対戦相手の陣地が分かり次第、戦闘の勝敗確率を表示します"
+		},
+		"board": {
+			"final-board": "自分の最終盤面",
+			"seen-one-turn-ago": "1ターン前の陣地"
+		},
+		"post-match-stats": {
+			"damage-dealt": "与えた",
+			"damage-legend": "この試合のダメージ:",
+			"damage-taken": "受けた"
+		},
+		"sim": {
+			"add-and-pick-next": "追加して次をピックする",
+			"add-button": "追加",
+			"add-enchantment-placeholder": "エンチャントを追加…",
+			"add-minion-title": "ミニオンを追加",
+			"enchantment-search-placeholder": "エンチャントを検索…",
+			"enchantments-all": "すべて",
+			"enchantments-none": "エンチャントなし",
+			"enchantments-set": "セット",
+			"enchantments-title": "エンハンスメント",
+			"keywords-title": "キーワード",
+			"minion-duplicate": "複製",
+			"minion-edit": "編集",
+			"minion-move": "チームメイトの陣地に移動",
+			"minion-remove": "削除",
+			"mode-duos": "デュオ",
+			"mode-solo": "ソロ",
+			"out-of-date": "更新が必要",
+			"select-a-hero": "ヒーローを選択",
+			"select-a-hero-power": "ヒーローパワーを選択",
+			"select-a-quest-reward": "クエスト報酬を選択",
+			"select-a-trinket": "装飾品を選択",
+			"shared-health": "共有合計体力",
+			"stored-value-1": "値 1",
+			"stored-value-2": "値 2",
+			"stored-values-title": "保存された値",
+			"swap-teammate": "交換"
+		}
+	},
+	"twitch": {
+		"config": {
+			"battle-simulator": "戦闘シミュレータ",
+			"battlegrounds": "バトルグラウンド",
+			"constructed": "構築戦",
+			"general": "全般",
+			"horizontal-offset": "横方向のオフセット",
+			"horizontal-offset-help": "マウスオーバー時のボードを横にずらします。キャプチャ範囲に合わせて調整してください。",
+			"invert-tracker": "トラッカーの位置を反転",
+			"invert-tracker-help": "視聴者にはトラッカーを画面の左側に表示します。視聴者は自分で移動できます。",
+			"language": "言語",
+			"language-auto": "自動",
+			"language-help": "Twitchの言語を使い、Twitchが言語を渡さないときはブラウザの言語を使います。",
+			"magnifier": "虫めがねアイコンを上に",
+			"magnifier-bottom": "下",
+			"magnifier-help": "配信の邪魔にならないよう、虫めがねアイコンの位置を固定します。",
+			"magnifier-options-help": "ユーザー: 視聴者ごとに下か上を選べます。初期値は下です。下と上はリーダーボード上の位置を固定します。",
+			"magnifier-top": "上",
+			"magnifier-user": "ユーザー",
+			"minion-list": "ミニオンリスト",
+			"opponent-tracker": "対戦相手トラッカー",
+			"page-title": "設定ページ",
+			"save": "保存",
+			"title": "Firestoneオーバーレイ",
+			"widgets": "ウィジェット",
+			"widgets-help": "視聴者には初期状態で表示されますが、設定で自分用に変更できます。"
+		}
+	},
+	"global": {
+		"hs-terms": {
+			"resilient": "強靭"
+		},
+		"mechanics": {
+			"bacon_elemental_invocation": "エレメンタルの加護",
+			"bacon_mission": "使命",
+			"bacon_old_god": "神祇",
+			"keyword_resilient": "強靭"
+		}
+	},
+	"session": {
+		"unknown-rating-change": "この対戦でのレーティング変動は不明です"
+	},
+	"turn-timer": {
+		"total-label": "合計",
+		"turn-label": "ターン"
+	}
+}
