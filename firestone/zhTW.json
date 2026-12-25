@@ -4193,7 +4193,7 @@
     },
     "decktracker": {
         "zones": {
-            "global-effects": "全體持續效果",
+            "global-effects": "光環效果",
             "in-deck": "牌堆中",
             "bottom-of-deck": "牌堆底",
             "top-of-deck": "牌堆頂",
