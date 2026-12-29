@@ -3334,7 +3334,7 @@
             "run-after-game": "本场对局结束后的轮次战绩",
             "see-my-page": "查看我的主页",
             "top-2": "前二",
-            "vod": "直播回放 {{value}}",
+            "vod": "直播回放",
             "wins-losses": "胜负场次"
         }
     },
@@ -3720,7 +3720,7 @@
             "opponent": "对手在本回合中已经抽了{{value}}张卡牌"
         },
         "bgs-rightmost-buff": {
-            "player": "酒馆最右边的卡牌获得+{{atk}}/+{{health}}"
+            "player": "酒馆中有一个随机随从获得+{{atk}}/+{{health}}"
         },
         "volumizer-buff": {
             "player": "你的扩音机在本局对战中获得+{{atk}}/+{{health}}"
@@ -6605,7 +6605,7 @@
                 "counter-undead-army-tooltip": "显示你的亡灵在本局对战中的攻击力/生命值总增益",
                 "counter-undead-army-label": "亡灵大军",
                 "counter-volumizer-buff-tooltip": "显示你的扩音机的额外攻击力/生命值",
-                "counter-rightmost-tooltip": "显示酒馆最右边随从的增益效果",
+                "counter-rightmost-tooltip": "显示酒馆中随机一个随从获得的加成",
                 "minions-list-show-single-tier-tooltip": "添加一个搜索按钮，可以按名称/文本筛选所有卡牌。",
                 "minions-list-show-single-tier-label": "显示搜索",
                 "minions-list-show-all-mechanics-label": "显示所有关键词",
@@ -6613,7 +6613,7 @@
                 "minions-list-show-timewarped-tooltip": "当时空扭曲在游戏中时，在卡牌列表中显示时空扭曲卡牌。",
                 "minions-list-show-all-mechanics-tooltip": "展开“能力”标签以显示所有支持的关键词",
                 "counter-volumizer-buff-label": "扩音机加成",
-                "counter-rightmost-label": "最右边加成",
+                "counter-rightmost-label": "酒馆随机加成",
                 "counter-tavern-stats-label": "酒馆统计数据",
                 "counter-tavern-stats-tooltip": "显示酒馆中随从的额外攻击力/生命值增益",
                 "counter-whelp-buff-tooltip": "显示你的雏龙的攻击力/生命值额外增益",
@@ -8247,6 +8247,9 @@
             "bg-dark-gifts": {
                 "title": "黑暗之赐",
                 "lede": "查看顶尖玩家都选了哪些黑暗之赐，以及他们选用后的表现"
+            },
+            "streamers": {
+                "lede": "查看使用 Firestone 的主播在直播中进行的对局"
             }
         },
         "home": {
