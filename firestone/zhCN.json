@@ -1672,7 +1672,7 @@
                         "discovered-winrate-impact-header-tooltip": "对局中发现该卡牌时，相对于套牌胜率的平均胜率",
                         "discovered-winrate-impact-tooltip-data": "此卡牌已被发现或抽到过{{value}}次。 此数据基于套牌类型，来自传说段位及钻石高段位顶尖玩家对战所有职业时的数据。",
                         "play-coin-filter": {
-                            "all": "后手",
+                            "all": "全部",
                             "play": "先手",
                             "coin": "后手"
                         },
